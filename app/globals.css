@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Hide horizontal scrollbar on Story Highlights while keeping scroll working */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
